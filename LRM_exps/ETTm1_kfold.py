@@ -20,9 +20,9 @@ base_model_name = 'ETTm1'
 weights_dir = 'model_weights'
 
 # ETTm1 is sampled every 15 mins. 
-# 48 steps = 12 hours. We predict 24 steps (6 hours) ahead.
+# 48 steps = 12 hours. We predict 96 steps (24 hours) ahead.
 LOOKBACK = 48      
-HORIZON = 24
+HORIZON = 96
 TARGET_COL = 'OT'  # Oil Temperature
 
 def prepare_ettm1_data(file_path):
