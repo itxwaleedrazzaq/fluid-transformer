@@ -1,20 +1,6 @@
 # Flexible Unified Information Dynamics (FLUID)
 ---
-This repository contains the original code used for the reproducible experiments presented in the paper **"FLUID: Continuous-Time Hyperconnected Sparse Transformer for Sink-Free Learning"**.
-
-> **Note:** This repository is no longer actively maintained and has been **deprecated**. The FLUID implementation has been moved to dedicated, actively maintained libraries for both TensorFlow and PyTorch.
-
-## TensorFlow
-
-- **GitHub:** https://github.com/itxwaleedrazzaq/keras-nac
-- **PyPI:** https://pypi.org/project/keras-nac/
-
-## PyTorch
-
-- **GitHub:** https://github.com/itxwaleedrazzaq/torch-nac
-- **PyPI:** https://pypi.org/project/torch-nac/
-
----
+This repository contains the original code used for the reproducible experiments presented in the paper **"FLUID: Continuous-Time Hyperconnected Sparse Transformer for Representation Learning"**.
 
 
 ## Experiments
@@ -52,8 +38,13 @@ Impact of key hyperparameters experiment.
 
 * Code available in: `Hyperparam_exp/`
 
+### 6. Causal Interpretation Experiments
 
-### 5. RunTime
+Causal intepretation experiments in Robot Operating Systems (ROS) 2.
+
+* Code available in: `causal_bot_exp/`
+
+### 7. RunTime
 
 Run-time & memory experiment.
 
