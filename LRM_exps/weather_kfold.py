@@ -21,9 +21,9 @@ base_model_name = 'Jenna_climate'
 weights_dir = 'model_weights'
 
 # Jena Climate is sampled every 10 mins. 
-# 48 steps = 8 hours. We predict 24 steps = 6 hours ahead.
+# 48 steps = 8 hours. We predict 96 steps = 16 hours ahead.
 LOOKBACK = 48      
-HORIZON = 24 
+HORIZON = 96
 TARGET_COL = 'T (degC)'  # temperature
 
 
